@@ -1,0 +1,2405 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "name": "Rashid Khan",
+      "country": "Afghanistan",
+      "position": "Bowler",
+      "price": 12.9,
+      "points": 0.0
+    },
+    {
+      "id": 16,
+      "name": "Mitchell Marsh",
+      "country": "Australia",
+      "position": "All-rounder",
+      "price": 12.8,
+      "points": 0.0
+    },
+    {
+      "id": 31,
+      "name": "Litton Das",
+      "country": "Bangladesh",
+      "position": "Wicket Keeper",
+      "price": 12.8,
+      "points": 0.0
+    },
+    {
+      "id": 46,
+      "name": "Dilpreet Bajwa",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 12.7,
+      "points": 0.0
+    },
+    {
+      "id": 61,
+      "name": "Harry Brook",
+      "country": "England",
+      "position": "Batsman",
+      "price": 12.6,
+      "points": 0.0
+    },
+    {
+      "id": 76,
+      "name": "Suryakumar Yadav",
+      "country": "India",
+      "position": "Batsman",
+      "price": 12.6,
+      "points": 0.0
+    },
+    {
+      "id": 91,
+      "name": "Paul Stirling",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 12.5,
+      "points": 0.0
+    },
+    {
+      "id": 106,
+      "name": "Wayne Madsen",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 12.4,
+      "points": 0.0
+    },
+    {
+      "id": 121,
+      "name": "Gerhard Erasmus",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 12.3,
+      "points": 0.0
+    },
+    {
+      "id": 136,
+      "name": "Rohit Paudel",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 12.2,
+      "points": 0.0
+    },
+    {
+      "id": 151,
+      "name": "Scott Edwards",
+      "country": "Netherlands",
+      "position": "Batsman",
+      "price": 12.2,
+      "points": 0.0
+    },
+    {
+      "id": 166,
+      "name": "Mitchell Santner",
+      "country": "New Zealand",
+      "position": "All-rounder",
+      "price": 12.1,
+      "points": 0.0
+    },
+    {
+      "id": 181,
+      "name": "Jatinder Singh",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 12.0,
+      "points": 0.0
+    },
+    {
+      "id": 196,
+      "name": "Babar Azam",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 11.9,
+      "points": 0.0
+    },
+    {
+      "id": 211,
+      "name": "Aiden Markram",
+      "country": "South Africa",
+      "position": "Batsman",
+      "price": 11.9,
+      "points": 0.0
+    },
+    {
+      "id": 226,
+      "name": "Dasun Shanaka",
+      "country": "Sri Lanka",
+      "position": "All-rounder",
+      "price": 11.8,
+      "points": 0.0
+    },
+    {
+      "id": 241,
+      "name": "Muhammad Waseem",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 11.7,
+      "points": 0.0
+    },
+    {
+      "id": 256,
+      "name": "Monank Patel",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 11.7,
+      "points": 0.0
+    },
+    {
+      "id": 271,
+      "name": "Nicholas Pooran",
+      "country": "West Indies",
+      "position": "Wicket Keeper",
+      "price": 11.6,
+      "points": 0.0
+    },
+    {
+      "id": 286,
+      "name": "Sikandar Raza",
+      "country": "Zimbabwe",
+      "position": "All-rounder",
+      "price": 11.5,
+      "points": 0.0
+    },
+    {
+      "id": 2,
+      "name": "Noor Ahmad",
+      "country": "Afghanistan",
+      "position": "Bowler",
+      "price": 11.4,
+      "points": 0.0
+    },
+    {
+      "id": 17,
+      "name": "Xavier Bartlett",
+      "country": "Australia",
+      "position": "Bowler",
+      "price": 11.3,
+      "points": 0.0
+    },
+    {
+      "id": 32,
+      "name": "Tanzid Hasan",
+      "country": "Bangladesh",
+      "position": "Batsman",
+      "price": 11.3,
+      "points": 0.0
+    },
+    {
+      "id": 47,
+      "name": "Ajayveer Hundal",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 11.2,
+      "points": 0.0
+    },
+    {
+      "id": 62,
+      "name": "Rehan Ahmed",
+      "country": "England",
+      "position": "Bowler",
+      "price": 11.1,
+      "points": 0.0
+    },
+    {
+      "id": 77,
+      "name": "Abhishek Sharma",
+      "country": "India",
+      "position": "Batsman",
+      "price": 11.1,
+      "points": 0.0
+    },
+    {
+      "id": 92,
+      "name": "Mark Adair",
+      "country": "Ireland",
+      "position": "Bowler",
+      "price": 11.0,
+      "points": 0.0
+    },
+    {
+      "id": 107,
+      "name": "Marcus Campopiano",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 10.9,
+      "points": 0.0
+    },
+    {
+      "id": 122,
+      "name": "Zane Green",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 10.8,
+      "points": 0.0
+    },
+    {
+      "id": 137,
+      "name": "Dipendra Singh Airee",
+      "country": "Nepal",
+      "position": "All-rounder",
+      "price": 10.8,
+      "points": 0.0
+    },
+    {
+      "id": 152,
+      "name": "Colin Ackermann",
+      "country": "Netherlands",
+      "position": "Batsman",
+      "price": 10.7,
+      "points": 0.0
+    },
+    {
+      "id": 167,
+      "name": "Finn Allen",
+      "country": "New Zealand",
+      "position": "Batsman",
+      "price": 10.6,
+      "points": 0.0
+    },
+    {
+      "id": 182,
+      "name": "Vinayak Shukla",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 10.5,
+      "points": 0.0
+    },
+    {
+      "id": 197,
+      "name": "Mohammad Rizwan",
+      "country": "Pakistan",
+      "position": "Wicket Keeper",
+      "price": 10.4,
+      "points": 0.0
+    },
+    {
+      "id": 212,
+      "name": "Corbin Bosch",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 10.4,
+      "points": 0.0
+    },
+    {
+      "id": 227,
+      "name": "Pathum Nissanka",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 10.3,
+      "points": 0.0
+    },
+    {
+      "id": 242,
+      "name": "Ahmed Raza",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 10.2,
+      "points": 0.0
+    },
+    {
+      "id": 257,
+      "name": "Aaron Jones",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 10.2,
+      "points": 0.0
+    },
+    {
+      "id": 272,
+      "name": "Rovman Powell",
+      "country": "West Indies",
+      "position": "Batsman",
+      "price": 10.1,
+      "points": 0.0
+    },
+    {
+      "id": 287,
+      "name": "Brian Bennett",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 13.0,
+      "points": 0.0
+    },
+    {
+      "id": 3,
+      "name": "Abdullah Ahmadzai",
+      "country": "Afghanistan",
+      "position": "Bowler",
+      "price": 9.9,
+      "points": 0.0
+    },
+    {
+      "id": 18,
+      "name": "Cooper Connolly",
+      "country": "Australia",
+      "position": "Batsman",
+      "price": 9.9,
+      "points": 0.0
+    },
+    {
+      "id": 33,
+      "name": "Parvez Hossain Emon",
+      "country": "Bangladesh",
+      "position": "Wicket Keeper",
+      "price": 9.8,
+      "points": 0.0
+    },
+    {
+      "id": 48,
+      "name": "Ansh Patel",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 9.8,
+      "points": 0.0
+    },
+    {
+      "id": 63,
+      "name": "Jofra Archer",
+      "country": "England",
+      "position": "Bowler",
+      "price": 9.8,
+      "points": 0.0
+    },
+    {
+      "id": 78,
+      "name": "Tilak Varma",
+      "country": "India",
+      "position": "Batsman",
+      "price": 9.8,
+      "points": 0.0
+    },
+    {
+      "id": 93,
+      "name": "Ross Adair",
+      "country": "Ireland",
+      "position": "Bowler",
+      "price": 9.7,
+      "points": 0.0
+    },
+    {
+      "id": 108,
+      "name": "Gian Piero Meade",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 9.7,
+      "points": 0.0
+    },
+    {
+      "id": 123,
+      "name": "Bernard Scholtz",
+      "country": "Namibia",
+      "position": "Bowler",
+      "price": 9.7,
+      "points": 0.0
+    },
+    {
+      "id": 138,
+      "name": "Sandeep Lamichhane",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 9.7,
+      "points": 0.0
+    },
+    {
+      "id": 153,
+      "name": "Noah Croes",
+      "country": "Netherlands",
+      "position": "Batsman",
+      "price": 9.7,
+      "points": 0.0
+    },
+    {
+      "id": 168,
+      "name": "Michael Bracewell",
+      "country": "New Zealand",
+      "position": "All-rounder",
+      "price": 9.6,
+      "points": 0.0
+    },
+    {
+      "id": 183,
+      "name": "Mohammad Nadeem",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 9.6,
+      "points": 0.0
+    },
+    {
+      "id": 198,
+      "name": "Fakhar Zaman",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 9.6,
+      "points": 0.0
+    },
+    {
+      "id": 213,
+      "name": "Dewald Brevis",
+      "country": "South Africa",
+      "position": "Batsman",
+      "price": 9.6,
+      "points": 0.0
+    },
+    {
+      "id": 228,
+      "name": "Kusal Mendis",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 9.5,
+      "points": 0.0
+    },
+    {
+      "id": 243,
+      "name": "CP Rizwan",
+      "country": "UAE",
+      "position": "Wicket Keeper",
+      "price": 9.5,
+      "points": 0.0
+    },
+    {
+      "id": 258,
+      "name": "Andries Gous",
+      "country": "USA",
+      "position": "Wicket Keeper",
+      "price": 9.5,
+      "points": 0.0
+    },
+    {
+      "id": 273,
+      "name": "Roston Chase",
+      "country": "West Indies",
+      "position": "Batsman",
+      "price": 9.5,
+      "points": 0.0
+    },
+    {
+      "id": 288,
+      "name": "Ryan Burl",
+      "country": "Zimbabwe",
+      "position": "All-rounder",
+      "price": 9.4,
+      "points": 0.0
+    },
+    {
+      "id": 19,
+      "name": "Pat Cummins",
+      "country": "Australia",
+      "position": "Bowler",
+      "price": 9.4,
+      "points": 0.0
+    },
+    {
+      "id": 154,
+      "name": "Bas de Leede",
+      "country": "Netherlands",
+      "position": "All-rounder",
+      "price": 9.4,
+      "points": 0.0
+    },
+    {
+      "id": 214,
+      "name": "Quinton de Kock",
+      "country": "South Africa",
+      "position": "Wicket Keeper",
+      "price": 9.4,
+      "points": 0.0
+    },
+    {
+      "id": 66,
+      "name": "Jos Buttler",
+      "country": "England",
+      "position": "Wicket Keeper",
+      "price": 9.4,
+      "points": 0.0
+    },
+    {
+      "id": 82,
+      "name": "Hardik Pandya",
+      "country": "India",
+      "position": "All-rounder",
+      "price": 9.3,
+      "points": 0.0
+    },
+    {
+      "id": 172,
+      "name": "Lockie Ferguson",
+      "country": "New Zealand",
+      "position": "Bowler",
+      "price": 9.3,
+      "points": 0.0
+    },
+    {
+      "id": 24,
+      "name": "Travis Head",
+      "country": "Australia",
+      "position": "Batsman",
+      "price": 9.3,
+      "points": 0.0
+    },
+    {
+      "id": 41,
+      "name": "Mustafizur Rahman",
+      "country": "Bangladesh",
+      "position": "Bowler",
+      "price": 9.3,
+      "points": 0.0
+    },
+    {
+      "id": 4,
+      "name": "Sediqullah Atal",
+      "country": "Afghanistan",
+      "position": "Batsman",
+      "price": 9.2,
+      "points": 0.0
+    },
+    {
+      "id": 34,
+      "name": "Saif Hassan",
+      "country": "Bangladesh",
+      "position": "Batsman",
+      "price": 9.2,
+      "points": 0.0
+    },
+    {
+      "id": 49,
+      "name": "Dilon Heyliger",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 9.2,
+      "points": 0.0
+    },
+    {
+      "id": 64,
+      "name": "Tom Banton",
+      "country": "England",
+      "position": "Batsman",
+      "price": 9.2,
+      "points": 0.0
+    },
+    {
+      "id": 79,
+      "name": "Sanju Samson",
+      "country": "India",
+      "position": "Wicket Keeper",
+      "price": 9.2,
+      "points": 0.0
+    },
+    {
+      "id": 94,
+      "name": "Ben Calitz",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 9.1,
+      "points": 0.0
+    },
+    {
+      "id": 109,
+      "name": "Zain Ali",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 9.1,
+      "points": 0.0
+    },
+    {
+      "id": 124,
+      "name": "Ruben Trumpelmann",
+      "country": "Namibia",
+      "position": "Bowler",
+      "price": 9.1,
+      "points": 0.0
+    },
+    {
+      "id": 139,
+      "name": "Kushal Bhurtel",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 9.1,
+      "points": 0.0
+    },
+    {
+      "id": 169,
+      "name": "Mark Chapman",
+      "country": "New Zealand",
+      "position": "Batsman",
+      "price": 9.0,
+      "points": 0.0
+    },
+    {
+      "id": 184,
+      "name": "Shakeel Ahmad",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 9.0,
+      "points": 0.0
+    },
+    {
+      "id": 199,
+      "name": "Muhammad Amir",
+      "country": "Pakistan",
+      "position": "Bowler",
+      "price": 9.9,
+      "points": 0.0
+    },
+    {
+      "id": 229,
+      "name": "Kamil Mishara",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 8.9,
+      "points": 0.0
+    },
+    {
+      "id": 244,
+      "name": "Kamran Daud",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 8.8,
+      "points": 0.0
+    },
+    {
+      "id": 259,
+      "name": "Steven Taylor",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 8.8,
+      "points": 0.0
+    },
+    {
+      "id": 274,
+      "name": "Shimron Hetmyer",
+      "country": "West Indies",
+      "position": "Batsman",
+      "price": 8.7,
+      "points": 0.0
+    },
+    {
+      "id": 289,
+      "name": "Graeme Cremer",
+      "country": "Zimbabwe",
+      "position": "Bowler",
+      "price": 8.7,
+      "points": 0.0
+    },
+    {
+      "id": 5,
+      "name": "Fazalhaq Farooqi",
+      "country": "Afghanistan",
+      "position": "Bowler",
+      "price": 8.6,
+      "points": 0.0
+    },
+    {
+      "id": 20,
+      "name": "Tim David",
+      "country": "Australia",
+      "position": "Batsman",
+      "price": 8.6,
+      "points": 0.0
+    },
+    {
+      "id": 35,
+      "name": "Tawhid Hridoy",
+      "country": "Bangladesh",
+      "position": "Batsman",
+      "price": 8.5,
+      "points": 0.0
+    },
+    {
+      "id": 50,
+      "name": "Harsh Thaker",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 8.5,
+      "points": 0.0
+    },
+    {
+      "id": 65,
+      "name": "Jacob Bethell",
+      "country": "England",
+      "position": "Batsman",
+      "price": 8.4,
+      "points": 0.0
+    },
+    {
+      "id": 80,
+      "name": "Shivam Dube",
+      "country": "India",
+      "position": "All-rounder",
+      "price": 8.4,
+      "points": 0.0
+    },
+    {
+      "id": 95,
+      "name": "Curtis Campher",
+      "country": "Ireland",
+      "position": "All-rounder",
+      "price": 8.3,
+      "points": 0.0
+    },
+    {
+      "id": 110,
+      "name": "Ali Hasan",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 8.3,
+      "points": 0.0
+    },
+    {
+      "id": 125,
+      "name": "JJ Smit",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 8.2,
+      "points": 0.0
+    },
+    {
+      "id": 140,
+      "name": "Aasif Sheikh",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 8.2,
+      "points": 0.0
+    },
+    {
+      "id": 155,
+      "name": "Aryan Dutt",
+      "country": "Netherlands",
+      "position": "All-rounder",
+      "price": 8.1,
+      "points": 0.0
+    },
+    {
+      "id": 170,
+      "name": "Devon Conway",
+      "country": "New Zealand",
+      "position": "Batsman",
+      "price": 8.1,
+      "points": 0.0
+    },
+    {
+      "id": 185,
+      "name": "Hammad Mirza",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 8.0,
+      "points": 0.0
+    },
+    {
+      "id": 200,
+      "name": "Shadab Khan",
+      "country": "Pakistan",
+      "position": "Bowler",
+      "price": 8.0,
+      "points": 0.0
+    },
+    {
+      "id": 215,
+      "name": "Marco Jansen",
+      "country": "South Africa",
+      "position": "All-rounder",
+      "price": 8.0,
+      "points": 0.0
+    },
+    {
+      "id": 230,
+      "name": "Kusal Perera",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 7.9,
+      "points": 0.0
+    },
+    {
+      "id": 245,
+      "name": "Rameez Raja Junior",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 7.9,
+      "points": 0.0
+    },
+    {
+      "id": 260,
+      "name": "Ali Khan",
+      "country": "USA",
+      "position": "Bowler",
+      "price": 7.8,
+      "points": 0.0
+    },
+    {
+      "id": 275,
+      "name": "Evin Lewis",
+      "country": "West Indies",
+      "position": "Batsman",
+      "price": 7.8,
+      "points": 0.0
+    },
+    {
+      "id": 290,
+      "name": "Bradley Evans",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 7.7,
+      "points": 0.0
+    },
+    {
+      "id": 6,
+      "name": "Rahmanullah Gurbaz",
+      "country": "Afghanistan",
+      "position": "Wicket Keeper",
+      "price": 7.7,
+      "points": 0.0
+    },
+    {
+      "id": 21,
+      "name": "Cameron Green",
+      "country": "Australia",
+      "position": "All-rounder",
+      "price": 7.6,
+      "points": 0.0
+    },
+    {
+      "id": 36,
+      "name": "Shamim Hossain",
+      "country": "Bangladesh",
+      "position": "Batsman",
+      "price": 7.6,
+      "points": 0.0
+    },
+    {
+      "id": 51,
+      "name": "Jaskarandeep Buttar",
+      "country": "Canada",
+      "position": "All-rounder",
+      "price": 7.5,
+      "points": 0.0
+    },
+    {
+      "id": 81,
+      "name": "Ishan Kishan",
+      "country": "India",
+      "position": "Wicket Keeper",
+      "price": 7.5,
+      "points": 0.0
+    },
+    {
+      "id": 96,
+      "name": "Gareth Delany",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 7.4,
+      "points": 0.0
+    },
+    {
+      "id": 111,
+      "name": "Crishan Jorge",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 7.4,
+      "points": 0.0
+    },
+    {
+      "id": 126,
+      "name": "Jan Frylinck",
+      "country": "Namibia",
+      "position": "All-rounder",
+      "price": 7.3,
+      "points": 0.0
+    },
+    {
+      "id": 141,
+      "name": "Sundeep Jora",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 7.3,
+      "points": 0.0
+    },
+    {
+      "id": 156,
+      "name": "Fred Klaassen",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 7.2,
+      "points": 0.0
+    },
+    {
+      "id": 171,
+      "name": "Jacob Duffy",
+      "country": "New Zealand",
+      "position": "Bowler",
+      "price": 7.2,
+      "points": 0.0
+    },
+    {
+      "id": 186,
+      "name": "Wasim Ali",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 7.1,
+      "points": 0.0
+    },
+    {
+      "id": 201,
+      "name": "Saud Shakeel",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 7.1,
+      "points": 0.0
+    },
+    {
+      "id": 216,
+      "name": "George Linde",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 7.0,
+      "points": 0.0
+    },
+    {
+      "id": 231,
+      "name": "Dhananjaya de Silva",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 8.9,
+      "points": 0.0
+    },
+    {
+      "id": 246,
+      "name": "Muhammad Usman",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 8.9,
+      "points": 0.0
+    },
+    {
+      "id": 261,
+      "name": "Ian Holland",
+      "country": "USA",
+      "position": "Bowler",
+      "price": 8.8,
+      "points": 0.0
+    },
+    {
+      "id": 276,
+      "name": "Darren Bravo",
+      "country": "West Indies",
+      "position": "Batsman",
+      "price": 8.8,
+      "points": 0.0
+    },
+    {
+      "id": 291,
+      "name": "Clive Madande",
+      "country": "Zimbabwe",
+      "position": "Wicket Keeper",
+      "price": 8.7,
+      "points": 0.0
+    },
+    {
+      "id": 7,
+      "name": "Naveen Ul Haq",
+      "country": "Afghanistan",
+      "position": "Bowler",
+      "price": 8.7,
+      "points": 0.0
+    },
+    {
+      "id": 22,
+      "name": "Nathan Ellis",
+      "country": "Australia",
+      "position": "Bowler",
+      "price": 8.6,
+      "points": 0.0
+    },
+    {
+      "id": 37,
+      "name": "Quazi Nurul Hasan Sohan",
+      "country": "Bangladesh",
+      "position": "Wicket Keeper",
+      "price": 8.6,
+      "points": 0.0
+    },
+    {
+      "id": 52,
+      "name": "Kaleem Sana",
+      "country": "Canada",
+      "position": "Bowler",
+      "price": 8.5,
+      "points": 0.0
+    },
+    {
+      "id": 67,
+      "name": "Sam Curran",
+      "country": "England",
+      "position": "All-rounder",
+      "price": 8.5,
+      "points": 0.0
+    },
+    {
+      "id": 97,
+      "name": "George Dockrell",
+      "country": "Ireland",
+      "position": "Bowler",
+      "price": 8.4,
+      "points": 0.0
+    },
+    {
+      "id": 112,
+      "name": "Harry Manenti",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 8.4,
+      "points": 0.0
+    },
+    {
+      "id": 127,
+      "name": "Louren Steenkamp",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 8.3,
+      "points": 0.0
+    },
+    {
+      "id": 142,
+      "name": "Aarif Sheikh",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 8.3,
+      "points": 0.0
+    },
+    {
+      "id": 157,
+      "name": "Kyle Klein",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 8.2,
+      "points": 0.0
+    },
+    {
+      "id": 187,
+      "name": "Karan Sonavale",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 8.2,
+      "points": 0.0
+    },
+    {
+      "id": 202,
+      "name": "Shaheen Afridi",
+      "country": "Pakistan",
+      "position": "Bowler",
+      "price": 8.1,
+      "points": 0.0
+    },
+    {
+      "id": 217,
+      "name": "Keshav Maharaj",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 8.1,
+      "points": 0.0
+    },
+    {
+      "id": 232,
+      "name": "Niroshan Dickwella",
+      "country": "Sri Lanka",
+      "position": "Wicket Keeper",
+      "price": 8.0,
+      "points": 0.0
+    },
+    {
+      "id": 247,
+      "name": "Rohan Mustafa",
+      "country": "UAE",
+      "position": "Bowler",
+      "price": 8.0,
+      "points": 0.0
+    },
+    {
+      "id": 262,
+      "name": "Sanjay Krishnamurthi",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 8.0,
+      "points": 0.0
+    },
+    {
+      "id": 277,
+      "name": "Andre Russell",
+      "country": "West Indies",
+      "position": "All-rounder",
+      "price": 7.9,
+      "points": 0.0
+    },
+    {
+      "id": 292,
+      "name": "Tinotenda Maposa",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 7.9,
+      "points": 0.0
+    },
+    {
+      "id": 8,
+      "name": "Mohammad Ishaq",
+      "country": "Afghanistan",
+      "position": "Wicket Keeper",
+      "price": 7.8,
+      "points": 0.0
+    },
+    {
+      "id": 23,
+      "name": "Josh Hazlewood",
+      "country": "Australia",
+      "position": "Bowler",
+      "price": 7.8,
+      "points": 0.0
+    },
+    {
+      "id": 38,
+      "name": "Shak Mahedi Hasan",
+      "country": "Bangladesh",
+      "position": "All-rounder",
+      "price": 7.7,
+      "points": 0.0
+    },
+    {
+      "id": 53,
+      "name": "Kanwarpal Tathgur",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 7.7,
+      "points": 0.0
+    },
+    {
+      "id": 68,
+      "name": "Liam Dawson",
+      "country": "England",
+      "position": "Bowler",
+      "price": 7.6,
+      "points": 0.0
+    },
+    {
+      "id": 83,
+      "name": "Arshdeep Singh",
+      "country": "India",
+      "position": "Bowler",
+      "price": 7.6,
+      "points": 0.0
+    },
+    {
+      "id": 98,
+      "name": "Matthew Humphreys",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 7.5,
+      "points": 0.0
+    },
+    {
+      "id": 113,
+      "name": "Anthony Mosca",
+      "country": "Italy",
+      "position": "Bowler",
+      "price": 7.5,
+      "points": 0.0
+    },
+    {
+      "id": 128,
+      "name": "Malan Kruger",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 7.4,
+      "points": 0.0
+    },
+    {
+      "id": 143,
+      "name": "Basir Ahamad",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 7.4,
+      "points": 0.0
+    },
+    {
+      "id": 158,
+      "name": "Michael Levitt",
+      "country": "Netherlands",
+      "position": "Batsman",
+      "price": 7.3,
+      "points": 0.0
+    },
+    {
+      "id": 173,
+      "name": "Matt Henry",
+      "country": "New Zealand",
+      "position": "Bowler",
+      "price": 7.3,
+      "points": 0.0
+    },
+    {
+      "id": 188,
+      "name": "Shah Faisal",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 7.2,
+      "points": 0.0
+    },
+    {
+      "id": 203,
+      "name": "Iftikhar Ahmed",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 7.2,
+      "points": 0.0
+    },
+    {
+      "id": 218,
+      "name": "Kwena Maphaka",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 7.1,
+      "points": 0.0
+    },
+    {
+      "id": 233,
+      "name": "Janith Liyanage",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 7.1,
+      "points": 0.0
+    },
+    {
+      "id": 248,
+      "name": "Chirag Suri",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 7.0,
+      "points": 0.0
+    },
+    {
+      "id": 263,
+      "name": "Nosthush Kenjige",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 8.9,
+      "points": 0.0
+    },
+    {
+      "id": 278,
+      "name": "Sunil Narine",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 293,
+      "name": "Tadiwanashe Marumani",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 9,
+      "name": "Shahidullah Kamal",
+      "country": "Afghanistan",
+      "position": "All-rounder",
+      "price": 6.7,
+      "points": 10.0
+    },
+    {
+      "id": 39,
+      "name": "Rishad Hossain",
+      "country": "Bangladesh",
+      "position": "Bowler",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 54,
+      "name": "Navneet Dhaliwal",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 6.6,
+      "points": 0.0
+    },
+    {
+      "id": 69,
+      "name": "Ben Duckett",
+      "country": "England",
+      "position": "Batsman",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 84,
+      "name": "Jasprit Bumrah",
+      "country": "India",
+      "position": "Bowler",
+      "price": 6.5,
+      "points": 25.0
+    },
+    {
+      "id": 99,
+      "name": "Josh Little",
+      "country": "Ireland",
+      "position": "Bowler",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 114,
+      "name": "Justin Mosca",
+      "country": "Italy",
+      "position": "Bowler",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 129,
+      "name": "Nicol Loftie-Eaton",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 6.3,
+      "points": 0.0
+    },
+    {
+      "id": 144,
+      "name": "Sompal Kami",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 159,
+      "name": "Zach Lion-Cachet",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 174,
+      "name": "Daryl Mitchell",
+      "country": "New Zealand",
+      "position": "Batsman",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 189,
+      "name": "Nadeem Khan",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 204,
+      "name": "Asif Ali",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 6.0,
+      "points": 0.0
+    },
+    {
+      "id": 219,
+      "name": "David Miller",
+      "country": "South Africa",
+      "position": "Batsman",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 234,
+      "name": "Charith Asalanka",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 249,
+      "name": "Fahad Alhashmi",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 264,
+      "name": "Darren Bravo",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 5.8
+    },
+    {
+      "id": 279,
+      "name": "Jason Holder",
+      "country": "West Indies",
+      "position": "All-rounder",
+      "price": 5.7,
+      "points": 0.0
+    },
+    {
+      "id": 294,
+      "name": "Wellington Masakadza",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 5.6,
+      "points": 0.0
+    },
+    {
+      "id": 10,
+      "name": "Mohammad Nabi",
+      "country": "Afghanistan",
+      "position": "All-rounder",
+      "price": 5.6,
+      "points": 0.0
+    },
+    {
+      "id": 25,
+      "name": "Josh Inglis",
+      "country": "Australia",
+      "position": "Wicket Keeper",
+      "price": 5.5,
+      "points": 0.0
+    },
+    {
+      "id": 40,
+      "name": "Nasum Ahmed",
+      "country": "Bangladesh",
+      "position": "Bowler",
+      "price": 5.5,
+      "points": 0.0
+    },
+    {
+      "id": 55,
+      "name": "Nicholas Kirton",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 5.4,
+      "points": 0.0
+    },
+    {
+      "id": 70,
+      "name": "Will Jacks",
+      "country": "England",
+      "position": "Batsman",
+      "price": 5.3,
+      "points": 0.0
+    },
+    {
+      "id": 85,
+      "name": "Harshit Rana",
+      "country": "India",
+      "position": "Bowler",
+      "price": 5.3,
+      "points": 0.0
+    },
+    {
+      "id": 100,
+      "name": "Barry McCarthy",
+      "country": "Ireland",
+      "position": "Bowler",
+      "price": 5.2,
+      "points": 0.0
+    },
+    {
+      "id": 115,
+      "name": "Syed Naqvi",
+      "country": "Italy",
+      "position": "Bowler",
+      "price": 5.2,
+      "points": 0.0
+    },
+    {
+      "id": 130,
+      "name": "Jack Brassell",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 5.1,
+      "points": 0.0
+    },
+    {
+      "id": 145,
+      "name": "Karan KC",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 5.0,
+      "points": 0.0
+    },
+    {
+      "id": 160,
+      "name": "Max O'Dowd",
+      "country": "Netherlands",
+      "position": "Batsman",
+      "price": 5.0,
+      "points": 0.0
+    },
+    {
+      "id": 175,
+      "name": "Kyle Jamieson",
+      "country": "New Zealand",
+      "position": "Bowler",
+      "price": 4.9,
+      "points": 0.0
+    },
+    {
+      "id": 190,
+      "name": "Sufyan Mehmood",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 4.9,
+      "points": 0.0
+    },
+    {
+      "id": 205,
+      "name": "Haider Ali",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 4.8,
+      "points": 0.0
+    },
+    {
+      "id": 220,
+      "name": "Lungi Ngidi",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 4.7,
+      "points": 0.0
+    },
+    {
+      "id": 235,
+      "name": "Kamindu Mendis",
+      "country": "Sri Lanka",
+      "position": "Batsman",
+      "price": 4.7,
+      "points": 0.0
+    },
+    {
+      "id": 250,
+      "name": "Zahoor Khan",
+      "country": "UAE",
+      "position": "Bowler",
+      "price": 4.6,
+      "points": 0.0
+    },
+    {
+      "id": 265,
+      "name": "Jaskaran Malhi",
+      "country": "USA",
+      "position": "Bowler",
+      "price": 4.6,
+      "points": 0.0
+    },
+    {
+      "id": 280,
+      "name": "Alzarri Joseph",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 6.9,
+      "points": 0.0
+    },
+    {
+      "id": 295,
+      "name": "Tony Munyonga",
+      "country": "Zimbabwe",
+      "position": "Bowler",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 11,
+      "name": "Gulbadin Naib",
+      "country": "Afghanistan",
+      "position": "All-rounder",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 26,
+      "name": "Matthew Kuhnemann",
+      "country": "Australia",
+      "position": "Bowler",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 56,
+      "name": "Ravinderpal Singh",
+      "country": "Canada",
+      "position": "Bowler",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 71,
+      "name": "Jamie Overton",
+      "country": "England",
+      "position": "All-rounder",
+      "price": 6.6,
+      "points": 0.0
+    },
+    {
+      "id": 86,
+      "name": "Varun Chakaravarthy",
+      "country": "India",
+      "position": "Bowler",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 101,
+      "name": "Harry Tector",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 116,
+      "name": "Benjamin Manenti",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 131,
+      "name": "Ben Shikongo",
+      "country": "Namibia",
+      "position": "Bowler",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 146,
+      "name": "Nandan Yadav",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 6.3,
+      "points": 0.0
+    },
+    {
+      "id": 161,
+      "name": "Logan van Beek",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 176,
+      "name": "James Neesham",
+      "country": "New Zealand",
+      "position": "All-rounder",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 191,
+      "name": "Jay Odedra",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 206,
+      "name": "Abdullah Shafique",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 221,
+      "name": "Anrich Nortje",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 6.0,
+      "points": 0.0
+    },
+    {
+      "id": 236,
+      "name": "Pavan Rathnayake",
+      "country": "Sri Lanka",
+      "position": "Bowler",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 251,
+      "name": "Vriitya Aravind",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 266,
+      "name": "Jaskaran Singh",
+      "country": "USA",
+      "position": "Bowler",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 281,
+      "name": "Romesh Shepherd",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 296,
+      "name": "Tashinga Musekiwa",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 5.7,
+      "points": 0.0
+    },
+    {
+      "id": 12,
+      "name": "Azmatullah Omarzai",
+      "country": "Afghanistan",
+      "position": "All-rounder",
+      "price": 5.6,
+      "points": 0.0
+    },
+    {
+      "id": 27,
+      "name": "Glenn Maxwell",
+      "country": "Australia",
+      "position": "All-rounder",
+      "price": 5.6,
+      "points": 0.0
+    },
+    {
+      "id": 42,
+      "name": "Tanzim Hasan Sakib",
+      "country": "Bangladesh",
+      "position": "Bowler",
+      "price": 5.5,
+      "points": 0.0
+    },
+    {
+      "id": 57,
+      "name": "Saad Bin Zafar",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 5.5,
+      "points": 0.0
+    },
+    {
+      "id": 72,
+      "name": "Adil Rashid",
+      "country": "England",
+      "position": "Bowler",
+      "price": 5.4,
+      "points": 0.0
+    },
+    {
+      "id": 87,
+      "name": "Kuldeep Yadav",
+      "country": "India",
+      "position": "Bowler",
+      "price": 5.3,
+      "points": 0.0
+    },
+    {
+      "id": 102,
+      "name": "Tim Tector",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 5.3,
+      "points": 0.0
+    },
+    {
+      "id": 117,
+      "name": "Jaspreet Singh",
+      "country": "Italy",
+      "position": "Bowler",
+      "price": 5.2,
+      "points": 0.0
+    },
+    {
+      "id": 132,
+      "name": "JC Balt",
+      "country": "Namibia",
+      "position": "Bowler",
+      "price": 5.2,
+      "points": 0.0
+    },
+    {
+      "id": 147,
+      "name": "Gulshan Jha",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 5.1,
+      "points": 0.0
+    },
+    {
+      "id": 162,
+      "name": "Timm van der Gugten",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 5.0,
+      "points": 0.0
+    },
+    {
+      "id": 177,
+      "name": "Glenn Phillips",
+      "country": "New Zealand",
+      "position": "Batsman",
+      "price": 5.0,
+      "points": 0.0
+    },
+    {
+      "id": 192,
+      "name": "Shafiq Jan",
+      "country": "Oman",
+      "position": "Bowler",
+      "price": 4.9,
+      "points": 0.0
+    },
+    {
+      "id": 207,
+      "name": "Haris Rauf",
+      "country": "Pakistan",
+      "position": "Bowler",
+      "price": 4.9,
+      "points": 0.0
+    },
+    {
+      "id": 222,
+      "name": "Kagiso Rabada",
+      "country": "South Africa",
+      "position": "Bowler",
+      "price": 4.8,
+      "points": 0.0
+    },
+    {
+      "id": 237,
+      "name": "Sahan Arachchige",
+      "country": "Sri Lanka",
+      "position": "Bowler",
+      "price": 4.7,
+      "points": 0.0
+    },
+    {
+      "id": 252,
+      "name": "Basil Hameed",
+      "country": "UAE",
+      "position": "Bowler",
+      "price": 4.7,
+      "points": 0.0
+    },
+    {
+      "id": 267,
+      "name": "Corey Anderson",
+      "country": "USA",
+      "position": "All-rounder",
+      "price": 4.6,
+      "points": 0.0
+    },
+    {
+      "id": 282,
+      "name": "Hayden Walsh Jr",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 4.6,
+      "points": 0.0
+    },
+    {
+      "id": 297,
+      "name": "Blessing Muzarabani",
+      "country": "Zimbabwe",
+      "position": "Bowler",
+      "price": 6.9,
+      "points": 0.0
+    },
+    {
+      "id": 13,
+      "name": "Mujeeb Ur Rahman",
+      "country": "Afghanistan",
+      "position": "Bowler",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 28,
+      "name": "Matthew Short",
+      "country": "Australia",
+      "position": "Batsman",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 43,
+      "name": "Taskin Ahmed",
+      "country": "Bangladesh",
+      "position": "Bowler",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 58,
+      "name": "Shivam Sharma",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 73,
+      "name": "Phil Salt",
+      "country": "England",
+      "position": "Batsman",
+      "price": 6.6,
+      "points": 0.0
+    },
+    {
+      "id": 88,
+      "name": "Axar Patel",
+      "country": "India",
+      "position": "All-rounder",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 103,
+      "name": "Lorcan Tucker",
+      "country": "Ireland",
+      "position": "Wicket Keeper",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 118,
+      "name": "JJ Smuts",
+      "country": "Italy",
+      "position": "Batsman",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 133,
+      "name": "Dylan Leicher",
+      "country": "Namibia",
+      "position": "Bowler",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 148,
+      "name": "Lalit Rajbanshi",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 6.3,
+      "points": 0.0
+    },
+    {
+      "id": 163,
+      "name": "Roelof van der Merwe",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 178,
+      "name": "Rachin Ravindra",
+      "country": "New Zealand",
+      "position": "All-rounder",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 193,
+      "name": "Ashish Odedara",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 208,
+      "name": "Imad Wasim",
+      "country": "Pakistan",
+      "position": "All-rounder",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 223,
+      "name": "Ryan Rickelton",
+      "country": "South Africa",
+      "position": "Batsman",
+      "price": 6.0,
+      "points": 0.0
+    },
+    {
+      "id": 238,
+      "name": "Wanindu Hasaranga",
+      "country": "Sri Lanka",
+      "position": "Bowler",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 253,
+      "name": "Aryan Lakra",
+      "country": "UAE",
+      "position": "Bowler",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 268,
+      "name": "Nicholas Kimble",
+      "country": "USA",
+      "position": "Bowler",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 283,
+      "name": "Obed McCoy",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 298,
+      "name": "Dion Myers",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 5.7,
+      "points": 0.0
+    },
+    {
+      "id": 14,
+      "name": "Darwish Rasooli",
+      "country": "Afghanistan",
+      "position": "Batsman",
+      "price": 5.6,
+      "points": 0.0
+    },
+    {
+      "id": 29,
+      "name": "Marcus Stoinis",
+      "country": "Australia",
+      "position": "All-rounder",
+      "price": 5.6,
+      "points": 0.0
+    },
+    {
+      "id": 44,
+      "name": "Shaif Uddin",
+      "country": "Bangladesh",
+      "position": "All-rounder",
+      "price": 5.5,
+      "points": 0.0
+    },
+    {
+      "id": 59,
+      "name": "Shreyas Movva",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 5.5,
+      "points": 0.0
+    },
+    {
+      "id": 74,
+      "name": "Josh Tongue",
+      "country": "England",
+      "position": "Bowler",
+      "price": 5.4,
+      "points": 0.0
+    },
+    {
+      "id": 89,
+      "name": "Washington Sundar",
+      "country": "India",
+      "position": "Bowler",
+      "price": 5.3,
+      "points": 0.0
+    },
+    {
+      "id": 104,
+      "name": "Ben White",
+      "country": "Ireland",
+      "position": "Batsman",
+      "price": 5.3,
+      "points": 0.0
+    },
+    {
+      "id": 119,
+      "name": "Grant Stewart",
+      "country": "Italy",
+      "position": "Bowler",
+      "price": 5.2,
+      "points": 0.0
+    },
+    {
+      "id": 134,
+      "name": "WP Myburgh",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 5.2,
+      "points": 0.0
+    },
+    {
+      "id": 149,
+      "name": "Sher Malla",
+      "country": "Nepal",
+      "position": "Batsman",
+      "price": 5.1,
+      "points": 0.0
+    },
+    {
+      "id": 164,
+      "name": "Paul van Meekeren",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 5.0,
+      "points": 0.0
+    },
+    {
+      "id": 179,
+      "name": "Tim Seifert",
+      "country": "New Zealand",
+      "position": "Wicket Keeper",
+      "price": 5.0,
+      "points": 0.0
+    },
+    {
+      "id": 194,
+      "name": "Jiten Ramanandi",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 4.9,
+      "points": 0.0
+    },
+    {
+      "id": 209,
+      "name": "Saim Ayub",
+      "country": "Pakistan",
+      "position": "Batsman",
+      "price": 4.9,
+      "points": 0.0
+    },
+    {
+      "id": 224,
+      "name": "Jason Smith",
+      "country": "South Africa",
+      "position": "Wicket Keeper",
+      "price": 4.8,
+      "points": 0.0
+    },
+    {
+      "id": 239,
+      "name": "Dunith Wellalage",
+      "country": "Sri Lanka",
+      "position": "Bowler",
+      "price": 4.7,
+      "points": 0.0
+    },
+    {
+      "id": 254,
+      "name": "Ali Naseer",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 4.7,
+      "points": 0.0
+    },
+    {
+      "id": 269,
+      "name": "Paramvir Singh",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 4.6,
+      "points": 0.0
+    },
+    {
+      "id": 284,
+      "name": "Gudakesh Motie",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 4.6,
+      "points": 0.0
+    },
+    {
+      "id": 299,
+      "name": "Richard Ngarava",
+      "country": "Zimbabwe",
+      "position": "Bowler",
+      "price": 6.9,
+      "points": 0.0
+    },
+    {
+      "id": 15,
+      "name": "Ibrahim Zadran",
+      "country": "Afghanistan",
+      "position": "Batsman",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 30,
+      "name": "Adam Zampa",
+      "country": "Australia",
+      "position": "Bowler",
+      "price": 6.8,
+      "points": 0.0
+    },
+    {
+      "id": 45,
+      "name": "Shoriful Islam",
+      "country": "Bangladesh",
+      "position": "Bowler",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 60,
+      "name": "Yuvraj Samra",
+      "country": "Canada",
+      "position": "Batsman",
+      "price": 6.7,
+      "points": 0.0
+    },
+    {
+      "id": 75,
+      "name": "Luke Wood",
+      "country": "England",
+      "position": "Bowler",
+      "price": 6.6,
+      "points": 0.0
+    },
+    {
+      "id": 90,
+      "name": "Rinku Singh",
+      "country": "India",
+      "position": "Batsman",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 105,
+      "name": "Craig Young",
+      "country": "Ireland",
+      "position": "Bowler",
+      "price": 6.5,
+      "points": 0.0
+    },
+    {
+      "id": 120,
+      "name": "Thomas Draca",
+      "country": "Italy",
+      "position": "Bowler",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 135,
+      "name": "Max Heingo",
+      "country": "Namibia",
+      "position": "Batsman",
+      "price": 6.4,
+      "points": 0.0
+    },
+    {
+      "id": 150,
+      "name": "Lokesh Bam",
+      "country": "Nepal",
+      "position": "Bowler",
+      "price": 6.3,
+      "points": 0.0
+    },
+    {
+      "id": 165,
+      "name": "Saqib Zulfiqar",
+      "country": "Netherlands",
+      "position": "Bowler",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 180,
+      "name": "Ish Sodhi",
+      "country": "New Zealand",
+      "position": "Bowler",
+      "price": 6.2,
+      "points": 0.0
+    },
+    {
+      "id": 195,
+      "name": "Hasnain Ali Shah",
+      "country": "Oman",
+      "position": "Batsman",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 210,
+      "name": "Mohammad Hasnain",
+      "country": "Pakistan",
+      "position": "Bowler",
+      "price": 6.1,
+      "points": 0.0
+    },
+    {
+      "id": 225,
+      "name": "Tristan Stubbs",
+      "country": "South Africa",
+      "position": "Batsman",
+      "price": 6.0,
+      "points": 0.0
+    },
+    {
+      "id": 240,
+      "name": "Milan Rathnayake",
+      "country": "Sri Lanka",
+      "position": "Bowler",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 255,
+      "name": "Qadri Akram Khan",
+      "country": "UAE",
+      "position": "Batsman",
+      "price": 5.9,
+      "points": 0.0
+    },
+    {
+      "id": 270,
+      "name": "Norman Grimmett",
+      "country": "USA",
+      "position": "Batsman",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 285,
+      "name": "Odean Smith",
+      "country": "West Indies",
+      "position": "Bowler",
+      "price": 5.8,
+      "points": 0.0
+    },
+    {
+      "id": 300,
+      "name": "Brendan Taylor",
+      "country": "Zimbabwe",
+      "position": "Batsman",
+      "price": 5.7,
+      "points": 0.0
+    }
+  ],
+  "leagues": [],
+  "matches": []
+}
